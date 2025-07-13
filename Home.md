@@ -60,36 +60,6 @@ Welcome to the Public-Library-Bagarji wiki!
 3. Download or read online
 4. Add to your reading list
 
-### **For Administrators**
-
-#### **1. Initial Setup**
-```bash
-# Clone repository
-git clone https://github.com/kaleemullahkhan786/Public-Library-Bagarji.git
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Configure environment
-cp env.example .env
-# Edit .env with your settings
-
-# Run migrations
-python manage.py migrate
-
-# Create superuser
-python manage.py createsuperuser
-
-# Start server
-python manage.py runserver
-```
-
-#### **2. Admin Panel Access**
-- **URL**: https://yourdomain.com/admin/
-- **Username**: Your superuser credentials
-- **Features**: Complete content management
-
----
 
 ## 📖 **User Manual**
 
