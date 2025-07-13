@@ -39,7 +39,7 @@ Welcome to the Public-Library-Bagarji wiki!
 
 #### **1. Accessing the Library**
 - **URL**: https://publiclibrarybagarji.com
-- **Mobile App**: Available on App Store and Google Play
+- **Mobile App**: ~Available on App Store and Google Play~
 - **Browser Support**: Chrome, Firefox, Safari, Edge
 
 #### **2. Creating an Account**
